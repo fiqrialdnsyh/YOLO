@@ -29,6 +29,10 @@ Eksperimen untuk kedua model dijalankan dengan konfigurasi yang identik untuk me
 
 ---
 
+![Grafik Perbandingan](grafik.png)
+
+---
+
 ## 🔎 Analisis Performa
 
 - **Plain-34**  
