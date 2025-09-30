@@ -5,21 +5,6 @@ Tujuan eksperimen ini adalah untuk menganalisis dampak dari *residual connection
 
 ---
 
-## ⚙️ Konfigurasi Hyperparameter
-
-Eksperimen untuk kedua model dijalankan dengan konfigurasi yang identik untuk memastikan perbandingan yang adil (kecuali *learning rate* untuk ResNet yang diturunkan untuk stabilitas).
-
-- **Optimizer**: Adam  
-- **Learning Rate**:  
-  - Plain-34: `0.001`  
-  - ResNet-34: `0.001`  
-- **Jumlah Epoch**: 2  
-- **Batch Size**: 32  
-- **Loss Function**: Cross-Entropy Loss  
-- **Jumlah Sampel Data**: 300  
-
----
-
 ## 📈 Perbandingan Performa dan Arsitektur (Epoch Terakhir)
 
 | Model     | Train Acc | Val Acc | Train Loss | Val Loss   | Jumlah Layer | Jumlah Parameter |
@@ -43,6 +28,23 @@ Eksperimen untuk kedua model dijalankan dengan konfigurasi yang identik untuk me
 - **ResNet-34**  
   Implementasi *residual connection* pada ResNet-34 diharapkan dapat mengatasi degradasi, namun hasil menunjukkan masalah berbeda.  
   Walaupun akurasi validasi sedikit lebih baik (**27.23%**), model mengalami ketidakstabilan *training* yang ekstrem, terbukti dari *validation loss* yang meledak hingga **1036.38** (*exploding gradients*).
+
+
+---
+
+
+## ⚙️ Konfigurasi Hyperparameter
+
+Eksperimen untuk kedua model dijalankan dengan konfigurasi yang identik untuk memastikan perbandingan yang adil (kecuali *learning rate* untuk ResNet yang diturunkan untuk stabilitas).
+
+- **Optimizer**: Adam  
+- **Learning Rate**:  
+  - Plain-34: `0.001`  
+  - ResNet-34: `0.001`  
+- **Jumlah Epoch**: 2  
+- **Batch Size**: 32  
+- **Loss Function**: Cross-Entropy Loss  
+- **Jumlah Sampel Data**: 300  
 
 ---
 
