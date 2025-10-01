@@ -52,3 +52,4 @@ Pada konfigurasi ini, *residual connection* **gagal memberikan dampak positif** 
 Penyebab paling mungkin adalah **hyperparameter yang tidak sesuai**, terutama *learning rate* (`0.001`) yang terlalu agresif untuk ResNet.  
 
 Eksperimen ini menegaskan bahwa arsitektur *deep network* sangat sensitif terhadap pemilihan hyperparameter, sehingga **tuning lebih hati-hati** diperlukan untuk melatih ResNet-34 secara stabil.
+Terimakasih
